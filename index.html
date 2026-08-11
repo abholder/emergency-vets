@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emergency Vet Clinics</title>
+<meta name="description" content="Emergency and after-hours vet clinics near Kansas City">
+
+<!-- Leaflet map library (free, no API key required) -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🚨 Emergency Vet Clinics</h1>
+  <p>After-hours &amp; emergency care near Kansas City — sorted closest first</p>
+</header>
+
+<div id="map"></div>
+
+<main>
+  <p class="legend">Tap a card for directions &amp; to call. Hours change — call ahead when possible.</p>
+  <div id="clinic-list" class="clinic-list"></div>
+</main>
+
+<footer>
+  Last updated: see data.js. To add or update a clinic, edit data.js directly or ask Claude — see README.md.
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
